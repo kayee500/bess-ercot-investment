@@ -38,7 +38,7 @@ is evaluated at the ERCOT `HB_NORTH` hub using complete 2025 hourly day-ahead pr
 
 ## Revised analysis, 2023 to 2026 (December 2026)
 
-Version 2.0.0 extends the analysis to 2023 to 2026 and replaces the original model. It is reproduced with:
+Version 2 extends the analysis to 2023 to 2026 and replaces the original model. The processed data are included, so the whole analysis runs with one command, without downloading anything. If the raw ERCOT files are placed in `data/raw/` (see `data/README.md`), the same command first rebuilds the data panels from them:
 
 ```bash
 python run_revision.py
