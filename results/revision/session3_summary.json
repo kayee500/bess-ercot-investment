@@ -1,0 +1,27 @@
+{
+ "annual_net_revenue_central": {
+  "2023": 446595.1335362972,
+  "2024": 118729.28594692101,
+  "2025": 72285.8582201579,
+  "2026": 61324.76757809995
+ },
+ "revenue_requirement_8pct": 164889.1356978498,
+ "required_toll_per_kw_month_8pct": 13.74076130815415,
+ "toll_benchmark_per_kw_month": [
+  7.52,
+  8.34
+ ],
+ "firming_per_kw_year": 15.0,
+ "lcos": {
+  "charging_cost": 17052.15914681169,
+  "discharged_mwh": 928.5374546267117,
+  "lcos_8pct": 195.94394812840918
+ },
+ "break_even_capex_per_kwh_8pct": {
+  "2023": 923.8141211898055,
+  "2024": 222.22393745476043,
+  "2025": 122.84105499939106,
+  "2026": 99.38574956261003
+ },
+ "capex_per_kwh_assumed": 321.0
+}

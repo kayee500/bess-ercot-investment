@@ -1,17 +1,18 @@
 {
-  "title": "Investment economics of grid-scale battery storage in ERCOT: code and processed results",
-  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Investment Economics and Business Models for Grid-Scale Lithium-Ion Battery Storage in ERCOT under AI-Related Demand Uncertainty', using public ERCOT day-ahead market data.",
+  "title": "Demand growth, market saturation and battery investment in ERCOT, 2023 to 2026: code and processed results",
+  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Demand growth, market saturation and the investment case for grid-scale batteries: Evidence from ERCOT, 2023 to 2026'. The model co-optimises day-ahead energy and five ancillary services with state-of-charge backing, values real-time trading, builds data-centre load scenarios from empirical supply curves, and appraises investment by vintage and business model, using public ERCOT data. Version 2.0.0 replaces the analysis of version 1.0.0.",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "license": "MIT",
   "keywords": [
     "battery energy storage",
     "ERCOT",
+    "ancillary services",
+    "market saturation",
+    "data centres",
     "investment appraisal",
-    "business models",
-    "Monte Carlo",
-    "energy arbitrage",
-    "ancillary services"
+    "co-optimisation",
+    "Monte Carlo"
   ],
   "creators": [
     {
@@ -33,6 +34,11 @@
       "name": "Oreoluwa, Abimbola Serifat",
       "affiliation": "University of Gloucestershire",
       "orcid": "0009-0006-5345-7356"
+    },
+    {
+      "name": "Agboyi, Odion",
+      "affiliation": "Umeå University",
+      "orcid": "0009-0005-8715-3310"
     }
   ]
 }

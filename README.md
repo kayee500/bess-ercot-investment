@@ -36,6 +36,47 @@ is evaluated at the ERCOT `HB_NORTH` hub using complete 2025 hourly day-ahead pr
 6. **Out-of-sample check.** The same model on 2026 data to 10 October 2026, compared with the
    same calendar period of 2025.
 
+## Revised analysis, 2023 to 2026 (December 2026)
+
+Version 2.0.0 extends the analysis to 2023 to 2026 and replaces the original model. It is reproduced with:
+
+```bash
+python run_revision.py
+```
+
+Main changes from version 1.0.0:
+
+- **Co-optimisation with energy-backed reserves** (`cooptim.py`). Energy and five ancillary services are co-optimised hour by
+  hour; every upward award must be sustained by stored energy for ERCOT's duration requirement (pre- and post-RTC+B rules),
+  and downward awards need headroom. Charge carries over between days on a rolling 48-hour horizon.
+- **Bias of the original model quantified** (`session1.py`). The original residual-capacity model is reproduced exactly and
+  compared with the co-optimised model, including the reserve value that the schedule's state of charge could deliver.
+- **Regulation deployment and real-time value** (`session2.py`, `rt.py`, `rt15.py`). Deployment shares of 0% to 20%, a
+  two-settlement real-time stage, and a 15-minute perfect-foresight real-time bound.
+- **Data-centre scenarios from load, not price multipliers** (`scenarios.py`). 5, 10 and 20 GW added to ERCOT net load,
+  flat or flexible, with and without new solar, priced through quarterly isotonic supply curves.
+- **Ancillary-service market depth** (`market_depth.py`). Requirements, battery fleet and clearing prices, 2023 to 2026.
+- **Investment by vintage and evidence-based business models** (`session3.py`). Merchant, merchant plus firming and tolls
+  valued at published market levels; no back-solved contract payments; Monte Carlo with explicit steps.
+
+### Where each table and figure comes from (revised manuscript)
+
+| Manuscript item | Produced by | Output file |
+|---|---|---|
+| Table 1, Fig. 1 | `bess_ercot.market_depth`, `bess_ercot.figures_v2` | `results/revision/market_depth.csv`, `figures/revision/fig2_saturation.pdf` |
+| Table 2 | data sources, see `data/README.md` | |
+| Table 3 | `bess_ercot.session1` | `results/revision/session1_decomposition.csv` |
+| Table 4, Fig. 2 | `bess_ercot.session2`, `bess_ercot.rt15`, `bess_ercot.figures_v2` | `results/revision/session2_revenue.csv`, `rt_arbitrage_bounds.csv`, `figures/revision/fig1_revenue_by_year.pdf` |
+| Table 5, Fig. 3 | `bess_ercot.scenarios`, `bess_ercot.figures_v2` | `results/revision/session2_scenarios.csv`, `figures/revision/fig3_scenarios.pdf` |
+| Tables 6 and 7 | `bess_ercot.session3` | `results/revision/session3_deterministic.csv`, `session3_montecarlo.csv`, `session3_summary.json` |
+| Every number in the text | read from the result files above | |
+
+Software: Python 3.13 with the pinned packages in `requirements.txt`; the optimisation uses the HiGHS solver through SciPy (`scipy.optimize.milp`).
+One command reproduces the whole analysis: `python run_revision.py`. The script that typesets the manuscript from these results will be added when the article is published.
+
+Results are written to `results/revision/` and figures to `figures/revision/`. The original analysis and its results
+remain in the repository for reference.
+
 ## Quick start
 
 ```bash

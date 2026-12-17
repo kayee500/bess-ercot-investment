@@ -5,3 +5,8 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+
+# Manuscript text and its builder: released on publication
+paper/revised_text.py
+paper/build_revised.py
+paper/build_response.py
