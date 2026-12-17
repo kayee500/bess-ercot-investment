@@ -1,8 +1,7 @@
 {
   "title": "Demand growth, market saturation and battery investment in ERCOT, 2023 to 2026: code and processed results",
-  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Demand growth, market saturation and the investment case for grid-scale batteries: Evidence from ERCOT, 2023 to 2026'. The model co-optimises day-ahead energy and five ancillary services with state-of-charge backing, values real-time trading, builds data-centre load scenarios from empirical supply curves, and appraises investment by vintage and business model, using public ERCOT data. Version 2.0.0 replaces the analysis of version 1.0.0.",
+  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Demand growth, market saturation and the investment case for grid-scale batteries: Evidence from ERCOT, 2023 to 2026'. The model co-optimises day-ahead energy and five ancillary services with state-of-charge backing, values real-time trading, builds data-centre load scenarios from empirical supply curves, and appraises investment by vintage and business model, using public ERCOT data. Version 2 replaces the analysis of version 1.0.0.",
   "upload_type": "software",
-  "version": "2.0.0",
   "license": "MIT",
   "keywords": [
     "battery energy storage",
