@@ -1,12 +1,12 @@
-# Investment economics of grid-scale battery storage in ERCOT
+# Demand growth, market saturation and battery investment in ERCOT, 2023 to 2026
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24020592.svg)](https://doi.org/10.5281/zenodo.24020592)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24020591.svg)](https://doi.org/10.5281/zenodo.24020591)
 
 Code and processed results for the manuscript:
 
-> John, K. S., John, S. A., Ezealigo, C., & Oreoluwa, A. S. (2026). *Investment Economics and Business Models for Grid-Scale
-> Lithium-Ion Battery Storage in ERCOT under AI-Related Demand Uncertainty.* Manuscript submitted
-> for publication.
+> John, K. S., John, S. A., Ezealigo, C., Oreoluwa, A. S., & Agboyi, O. (2026). *Demand growth, market
+> saturation and the investment case for grid-scale batteries: Evidence from ERCOT, 2023 to 2026.*
+> Manuscript under review.
 
 The code reproduces every number, table and figure in the manuscript from public ERCOT
 day-ahead market data. One command runs the full analysis in under a minute.
@@ -163,9 +163,11 @@ ERCOT market data are public and remain subject to ERCOT's terms of use. Code is
 
 ## How to cite the code
 
-> John, K. S., John, S. A., Ezealigo, C., & Oreoluwa, A. S. (2026). *Investment economics of
-> grid-scale battery storage in ERCOT: code and processed results* (Version 1.0.0) [Computer
-> software]. Zenodo. https://doi.org/10.5281/zenodo.24020592
+> John, K. S., John, S. A., Ezealigo, C., Oreoluwa, A. S., & Agboyi, O. (2026). *Demand growth, market
+> saturation and battery investment in ERCOT, 2023 to 2026: code and processed results* (Version 2.0.1)
+> [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333306
+
+The DOI 10.5281/zenodo.24020591 always resolves to the latest version.
 
 Please also cite the manuscript if you use this code.
 
